@@ -1,14 +1,14 @@
 mod.id = "waterdripsound"
 mod.name = "Drip Sounds"
 mod.group = "me.pieking1215.dripsounds"
-mod.version = "0.6.3"
+mod.version = "0.6.4"
 mod.description = "Makes drip particles play a sound (and other related changes)."
 mod.authors = "PieKing1215"
 mod.repo = "https://github.com/PieKing1215/DripSounds"
 mod.license = "LGPL-3.0-only"
 
-deps.fabric_loader = "0.19.5"
-loomx.loom_version = "1.18-SNAPSHOT"
+deps.fabric_loader = "0.20.1"
+loomx.loom_version = "1.19-SNAPSHOT"
 
 # Publishing
 modrinth_project = "T8MMXTpr"
@@ -17,20 +17,20 @@ curseforge_project = "448311"
 # ======== 26.4 ========
 
 ["26.4"]
-deps.mc = "26.4-snapshot-4"
-mod.mc_min = "26.4-snapshot-1"
+deps.mc = "26.4"
+mod.mc_min = "26.4"
 mod.display_mc_version = "26.4"
 
-deps.cloth = "26.3.159"
-mod.cloth_min = "26.3"
+deps.cloth = "26.4.162"
+mod.cloth_min = "26.4"
 
 [fabric."26.4"]
-deps.fabric_api = "0.163.0+26.4"
-deps.modmenu = "22.0.0-alpha.2"
+deps.fabric_api = "0.169.3+26.4"
+deps.modmenu = "22.0.0-rc.1"
 
-#[neoforge."26.4"]
-#deps.neoforge = "26.3.0.13-beta"
-#mod.neoforge_min = "26.4"
+[neoforge."26.4"]
+deps.neoforge = "26.4.0.25-beta"
+mod.neoforge_min = "26.4"
 
 # ======== 26.3 ========
 
@@ -47,7 +47,7 @@ deps.fabric_api = "0.161.0+26.3"
 deps.modmenu = "21.0.0"
 
 [neoforge."26.3"]
-deps.neoforge = "26.3.0.13-beta"
+deps.neoforge = "26.3.0.119"
 mod.neoforge_min = "26.3"
 
 # ======== 26.2 ========

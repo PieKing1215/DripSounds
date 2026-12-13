@@ -7,7 +7,7 @@ plugins {
     id("me.modmuss50.mod-publish-plugin") version "2.2.1"
 }
 
-stonecutter active "26.3-fabric"
+stonecutter active "26.4-fabric"
 
 // See https://stonecutter.kikugie.dev/wiki/config/params
 stonecutter parameters {

@@ -46,7 +46,7 @@ public class MixinFallAndLandParticle {
 
             if (play != null) {
                 // play the sound
-                float vol = Mth.clamp(DripSoundsConfig.GENERAL.volume.floatValue() * volumeMod, 0f, 1f);
+                float vol = Math.clamp(DripSoundsConfig.GENERAL.volume.floatValue() * volumeMod, 0f, 1f);
                 if(DripSoundsConfig.GENERAL.useDripstoneSounds.get()) {
                     vol *= Math.random() * 0.7 + 0.3; // same as vanilla dripstone drips
                 }
