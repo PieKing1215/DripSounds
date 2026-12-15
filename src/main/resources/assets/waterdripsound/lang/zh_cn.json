@@ -1,0 +1,21 @@
+{
+  "key.waterdripsound.category": "常规",
+  "config.waterdripsound.general": "Drip Sounds 配置",
+  "config.waterdripsound.enable": "启用滴水音效",
+  "config.waterdripsound.volume": "滴水音量",
+  "config.waterdripsound.volume.value": "音量：%s%%",
+  "config.waterdripsound.dripChance": "滴水概率",
+  "config.waterdripsound.dripChance.value": "1/%s",
+  "tooltip.config.waterdripsound.dripChance": "方块随机刻触发时生成滴水粒子的概率\n十分之一 = 原版，数值越大越不常见",
+  "config.waterdripsound.blockAnimateRangeMultiplier": "方块粒子范围倍率",
+  "config.waterdripsound.blockAnimateRangeMultiplier.value": "%sx（%s 格）",
+  "tooltip.config.waterdripsound.blockAnimateRangeMultiplier": "乘以方块粒子效果的最大范围\n（滴水、烟雾、落叶、萤火虫、气泡柱等）\n也会影响部分方块的环境音效（火、熔岩、传送门等）\n1.0 = 原版，数值越大粒子可生成的距离越远",
+  "config.waterdripsound.blockAnimateCountMultiplier": "方块粒子数量倍率",
+  "config.waterdripsound.blockAnimateCountMultiplier.value": "%sx",
+  "tooltip.config.waterdripsound.blockAnimateCountMultiplier": "乘以每刻更新粒子效果的方块数量\n数值越高，性能影响越明显！\n1.0 = 原版，数值越大生成粒子的方块越多\n若要保持与原版相同的密度，该值应设为范围倍率的平方\n（例如范围 2.0 -> 数量 4.0，范围 3.0 -> 数量 9.0，依此类推）",
+  "config.waterdripsound.blockAnimateNotSupported": "§e由于模组冲突，方块粒子选项已禁用：",
+  "config.waterdripsound.blockAnimateNotSupported.effective": "§e模组 \"Effective\" 已具备此功能",
+  "config.waterdripsound.useDripstoneSounds": "使用滴水石音效",
+  "tooltip.config.waterdripsound.useDripstoneSounds": "启用后，使用 1.17 加入的滴水石水/熔岩\n滴水音效。\n否则使用旧版本模组中的音效。",
+  "config.waterdripsound.soundCategory": "滴水音效分类"
+}

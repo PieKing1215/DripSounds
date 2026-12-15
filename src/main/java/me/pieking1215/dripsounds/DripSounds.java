@@ -56,6 +56,12 @@ public class DripSounds {
         //?} else
         //return new TranslatableComponent(key);
     }
+    public static MutableComponent translatableComponent(String key, Object... args) {
+        //? if >=1.19 {
+        return Component.translatable(key, args);
+        //?} else
+        //return new TranslatableComponent(key, args);
+    }
     public static MutableComponent literalComponent(String text) {
         //? if >=1.19 {
         return Component.literal(text);
